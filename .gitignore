@@ -1,0 +1,53 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio
+*.iml
+.idea/
+.DS_Store
+local.properties
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Generated files
+*.class
+gen/
+out/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Test outputs
+test-results/
+test-reports/
+
+# Lint
+lint/
+
+# Coverage
+jacoco/
+coverage/
+
+# NDK
+obj/
+.cxx/
+
+# Proguard
+proguard/
+
+# IntelliJ
+*.hprof
+
+# Secrets - never commit
+secrets.properties
+api-keys.properties

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colors - calming blue-green palette -->
+    <color name="primary">#2E7D6F</color>
+    <color name="primary_variant">#1B5E4F</color>
+    <color name="on_primary">#FFFFFF</color>
+    
+    <color name="secondary">#5C9CE6</color>
+    <color name="secondary_variant">#3D7CC7</color>
+    <color name="on_secondary">#FFFFFF</color>
+    
+    <color name="background">#F8FAFA</color>
+    <color name="on_background">#1C1C1E</color>
+    
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#1C1C1E</color>
+    
+    <color name="error">#B3261E</color>
+    <color name="on_error">#FFFFFF</color>
+    
+    <!-- Risk level colors - accessible and non-alarmist -->
+    <color name="risk_low">#4CAF50</color>
+    <color name="risk_moderate">#FFC107</color>
+    <color name="risk_high">#FF9800</color>
+    <color name="risk_severe">#F44336</color>
+    
+    <color name="risk_low_background">#E8F5E9</color>
+    <color name="risk_moderate_background">#FFF8E1</color>
+    <color name="risk_high_background">#FFF3E0</color>
+    <color name="risk_severe_background">#FFEBEE</color>
+    
+    <!-- Environmental category colors -->
+    <color name="air_quality">#7E57C2</color>
+    <color name="pollen">#66BB6A</color>
+    <color name="uv_index">#FFA726</color>
+    <color name="weather">#42A5F5</color>
+    
+    <!-- Neutral colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="disabled">#9E9E9E</color>
+    <color name="hint">#757575</color>
+    
+    <!-- Splash -->
+    <color name="splash_background">#2E7D6F</color>
+</resources>
